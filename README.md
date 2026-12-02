@@ -1,5 +1,20 @@
 # NamShub: A Personal Audiobook Gateway
 
+<table>
+  <tr>
+    <th>Home</th>
+    <th>Favorites</th>
+    <th>Player</th>
+  </tr>
+  <tr>
+    <td><img src="assets/screenshots/namshub-home.jpg" alt="NamShub Home screen with last-listened multipart audiobook and saved position" width="240"></td>
+    <td><img src="assets/screenshots/namshub-favorites.jpg" alt="NamShub Favorites screen showing audiobook covers and saved listening positions" width="240"></td>
+    <td><img src="assets/screenshots/namshub-player.jpg" alt="NamShub Player screen showing audiobook artwork, part selection, playback controls and browser-local resume" width="240"></td>
+  </tr>
+</table>
+
+*Owner-supplied screenshots of the NamShub interface. The Player screen explicitly shows browser-local resume; these images illustrate the UI, not proof that the staged cross-device synchronization candidate is deployed or that playback tests passed. Book cover artwork belongs to its respective rights holders.*
+
 > Personal homelab project · Existing Windows implementation · Synchronization candidate under review · Raspberry Pi migration on hold
 
 ## Overview
